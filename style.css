@@ -421,3 +421,13 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .document section { break-inside: avoid; }
   a { color: #000; text-decoration: underline; }
 }
+
+/* Documentos del centro legal: cuatro tarjetas, dos por fila en escritorio. */
+@media (min-width: 881px) { .cards-legal { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Navegación ampliada del centro legal. Conserva la identidad visual existente. */
+.nav-links { flex-wrap: wrap; justify-content: flex-end; }
+.nav-links a { white-space: nowrap; }
+.toc { max-height: calc(100vh - 125px); overflow-y: auto; }
+@media (max-width: 880px) { .nav { gap: 12px; } }
+@media (max-width: 720px) { .nav-links { justify-content: flex-start; overflow-x: visible; } }
